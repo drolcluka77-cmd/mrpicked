@@ -258,3 +258,43 @@ PRIV = {
    'Ha megváltoztatjuk az adatkezelést, frissítjük ezt az oldalt és a fenti dátumot.']),
  ]),
 }
+
+# --- Free AI analysis questionnaire (/ai-analysis/, /sl/ai-analiza/), added 29 Nov 2026 ---
+# Kept separate so the same facts are added to every language: one bullet in section 2,
+# three processors in section 5 and a new "last updated" date.
+_AI = {
+'EN': ('Last updated: 29 November 2026',
+ 'Free AI analysis questionnaire: your answers (industry, business name, town, website, how customers find you, Google reviews, main goal and main competitor), your email address, an optional first name and whether you ticked the optional box. We use them to run the analysis, email you the result with a link to book a call and send a copy to info@mrpicked.eu. Legal basis: steps taken at your request before a contract (Art. 6(1)(b) GDPR). The two follow-up emails are sent only if you tick the optional box (consent, Art. 6(1)(a) GDPR). To prevent abuse the service counts requests per IP address in memory for up to 24 hours.',
+ ['Railway Corporation (USA) runs the AI analysis service that receives the questionnaire.',
+  'OpenAI, L.L.C. (USA) generates the AI answers for the analysis. It receives the questions about your industry and town and your business details from the questionnaire, but not your email address or name.',
+  'Sendinblue SAS (Brevo, France) sends the AI analysis and the follow-up emails.']),
+'SL': ('Zadnja sprememba: 29. november 2026',
+ 'Vprašalnik za brezplačno AI analizo: vaši odgovori (panoga, ime podjetja, kraj, spletna stran, kako vas najdejo stranke, Google ocene, glavni cilj in glavni konkurent), e-poštni naslov, neobvezno ime in ali ste označili neobvezno polje. Uporabimo jih, da izvedemo analizo, vam rezultat pošljemo po e-pošti s povezavo za rezervacijo klica in kopijo pošljemo na info@mrpicked.eu. Pravna podlaga: ukrepi na vašo zahtevo pred sklenitvijo pogodbe (6(1)(b) člen GDPR). Dve nadaljnji sporočili pošljemo samo, če označite neobvezno polje (privolitev, 6(1)(a) člen GDPR). Za preprečevanje zlorab storitev do 24 ur v pomnilniku šteje zahteve po IP-naslovu.',
+ ['Railway Corporation (ZDA) poganja storitev za AI analizo, ki sprejme vprašalnik.',
+  'OpenAI, L.L.C. (ZDA) pripravi AI odgovore za analizo. Prejme vprašanja o vaši panogi in kraju ter podatke o podjetju iz vprašalnika, ne pa vašega e-poštnega naslova ali imena.',
+  'Sendinblue SAS (Brevo, Francija) pošlje AI analizo in nadaljnji sporočili.']),
+'HR': ('Zadnja izmjena: 29. studenoga 2026.',
+ 'Upitnik za besplatnu AI analizu: vaši odgovori (djelatnost, naziv tvrtke, mjesto, web-stranica, kako vas klijenti pronalaze, Google recenzije, glavni cilj i glavni konkurent), adresa e-pošte, neobavezno ime i jeste li označili neobavezno polje. Koristimo ih za provedbu analize, slanje rezultata e-poštom s poveznicom za rezervaciju poziva i slanje kopije na info@mrpicked.eu. Pravna osnova: radnje na vaš zahtjev prije sklapanja ugovora (čl. 6.(1)(b) GDPR-a). Dvije daljnje poruke šaljemo samo ako označite neobavezno polje (privola, čl. 6.(1)(a) GDPR-a). Radi sprječavanja zlouporabe usluga do 24 sata u memoriji broji zahtjeve po IP adresi.',
+ ['Railway Corporation (SAD) pokreće uslugu AI analize koja prima upitnik.',
+  'OpenAI, L.L.C. (SAD) izrađuje AI odgovore za analizu. Prima pitanja o vašoj djelatnosti i mjestu te podatke o tvrtki iz upitnika, ali ne i vašu adresu e-pošte ni ime.',
+  'Sendinblue SAS (Brevo, Francuska) šalje AI analizu i daljnje poruke.']),
+'IT': ('Ultimo aggiornamento: 29 novembre 2026',
+ "Questionario per l'analisi AI gratuita: le tue risposte (settore, nome dell'attività, località, sito web, come ti trovano i clienti, recensioni Google, obiettivo principale e principale concorrente), l'indirizzo email, il nome facoltativo e se hai spuntato la casella facoltativa. Li usiamo per eseguire l'analisi, inviarti il risultato via email con un link per prenotare una chiamata e inviarne una copia a info@mrpicked.eu. Base giuridica: misure adottate su tua richiesta prima di un contratto (art. 6(1)(b) GDPR). Le due email successive vengono inviate solo se spunti la casella facoltativa (consenso, art. 6(1)(a) GDPR). Per prevenire abusi il servizio conta le richieste per indirizzo IP in memoria per un massimo di 24 ore.",
+ ["Railway Corporation (USA) gestisce il servizio di analisi AI che riceve il questionario.",
+  "OpenAI, L.L.C. (USA) genera le risposte AI per l'analisi. Riceve le domande sul tuo settore e sulla tua località e i dati dell'attività dal questionario, ma non il tuo indirizzo email né il tuo nome.",
+  "Sendinblue SAS (Brevo, Francia) invia l'analisi AI e le email successive."]),
+'DE': ('Stand: 29. November 2026',
+ 'Fragebogen für die kostenlose KI-Analyse: Ihre Antworten (Branche, Firmenname, Ort, Website, wie Kunden Sie finden, Google-Bewertungen, Hauptziel und Hauptkonkurrent), Ihre E-Mail-Adresse, ein optionaler Vorname und ob Sie das optionale Kästchen angekreuzt haben. Wir verwenden sie, um die Analyse durchzuführen, Ihnen das Ergebnis mit einem Link zur Terminbuchung per E-Mail zu senden und eine Kopie an info@mrpicked.eu zu schicken. Rechtsgrundlage: vorvertragliche Maßnahmen auf Ihre Anfrage (Art. 6 Abs. 1 lit. b DSGVO). Die zwei Folge-E-Mails senden wir nur, wenn Sie das optionale Kästchen ankreuzen (Einwilligung, Art. 6 Abs. 1 lit. a DSGVO). Zum Schutz vor Missbrauch zählt der Dienst Anfragen pro IP-Adresse bis zu 24 Stunden im Arbeitsspeicher.',
+ ['Railway Corporation (USA) betreibt den KI-Analysedienst, der den Fragebogen empfängt.',
+  'OpenAI, L.L.C. (USA) erstellt die KI-Antworten für die Analyse. OpenAI erhält die Fragen zu Ihrer Branche und Ihrem Ort sowie die Firmenangaben aus dem Fragebogen, nicht aber Ihre E-Mail-Adresse oder Ihren Namen.',
+  'Sendinblue SAS (Brevo, Frankreich) versendet die KI-Analyse und die Folge-E-Mails.']),
+'HU': ('Utolsó módosítás: 2026. november 29.',
+ 'Az ingyenes AI-elemzés kérdőíve: az Ön válaszai (ágazat, cégnév, település, weboldal, hogyan találják meg az ügyfelek, Google-értékelések, fő cél és fő versenytárs), e-mail-címe, nem kötelező keresztneve, valamint hogy bejelölte-e a nem kötelező mezőt. Ezeket az elemzés elvégzésére, az eredmény e-mailben történő elküldésére (hívásfoglalási linkkel) és egy másolat info@mrpicked.eu címre küldésére használjuk. Jogalap: az Ön kérésére a szerződéskötést megelőzően tett lépések (GDPR 6. cikk (1) b)). A két további e-mailt csak akkor küldjük el, ha bejelöli a nem kötelező mezőt (hozzájárulás, GDPR 6. cikk (1) a)). A visszaélések megelőzése érdekében a szolgáltatás legfeljebb 24 óráig a memóriában számolja az IP-címenkénti kéréseket.',
+ ['A Railway Corporation (USA) működteti az AI-elemző szolgáltatást, amely a kérdőívet fogadja.',
+  'Az OpenAI, L.L.C. (USA) készíti az elemzéshez az AI-válaszokat. Megkapja az ágazatára és településére vonatkozó kérdéseket, valamint a kérdőívben megadott céges adatokat, de az e-mail-címét és a nevét nem.',
+  'A Sendinblue SAS (Brevo, Franciaország) küldi az AI-elemzést és a további e-maileket.']),
+}
+for _L, (_upd, _bullet, _procs) in _AI.items():
+    PRIV[_L]['updated'] = _upd
+    PRIV[_L]['sections'][1][1][0].insert(1, _bullet)
+    PRIV[_L]['sections'][4][1][0][1:1] = _procs

@@ -402,3 +402,8 @@ button[disabled]{opacity:.7;cursor:progress}
 .addon-grid{display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}
 @media (min-width:640px){.addon-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.addon-grid .addon{height:100%}.addon-grid .addon:last-child:nth-child(odd){grid-column:1/-1}}
 @media (min-width:1000px){.pb{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}.pb-incl{grid-column:1;grid-row:1}.pb-sum{grid-column:1;grid-row:2;position:sticky;top:96px}.pb-add{grid-column:2;grid-row:1 / span 2}}
+/* link to the AI analysis questionnaire (/ai-analysis/, /sl/ai-analiza/) */
+.qz-link{display:inline-flex;align-self:flex-start;margin-top:4px;color:var(--accent);font-weight:600;font-size:16px;text-decoration:underline;text-underline-offset:4px}
+.qz-link:hover{color:#fff}
+.qz-link-dark{color:var(--navy);font-weight:600;text-decoration:underline;text-underline-offset:4px}
+.qz-link-dark:hover{color:var(--blue)}
