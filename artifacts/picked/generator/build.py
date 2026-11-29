@@ -9,6 +9,7 @@ D = json.load(open(SRC, encoding='utf-8'))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from content import GEN, IND, ROI, IND_PATH, META_MAIN, META_IND, IND_ORDER
 from privacy import PRIV, PRIV_PATH
+from quiz import QUIZ_PATH, quiz_page
 
 CMP = {
  'EN': dict(cmpK="Compare", cmpH="Compare packages", g0="In every package", g1="Added in Recommended", g2="Added in Concierge", setupRow="One-time setup"),
@@ -650,6 +651,14 @@ for L, v in PAGES:
 palts = ''.join(f'\n    <xhtml:link rel="alternate" hreflang="{META[x]["hl"]}" href="{SITE + PRIV_PATH[x]}"/>' for x in LANGS)
 for L in LANGS:
     urls += f'  <url>\n    <loc>{SITE + PRIV_PATH[L]}</loc>\n    <lastmod>2026-11-22</lastmod>{palts}\n  </url>\n'
+for L in ('EN', 'SL'):
+    p = os.path.join(OUT, QUIZ_PATH[L], 'index.html')
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    open(p, 'w', encoding='utf-8').write(quiz_page(L, META, SITE, CK, rel, main_path))
+    print('wrote', p)
+qalts = ''.join(f'\n    <xhtml:link rel="alternate" hreflang="{META[x]["hl"]}" href="{SITE + QUIZ_PATH[x]}"/>' for x in ('EN', 'SL'))
+for L in ('EN', 'SL'):
+    urls += f'  <url>\n    <loc>{SITE + QUIZ_PATH[L]}</loc>\n    <lastmod>2026-11-29</lastmod>{qalts}\n  </url>\n'
 open(os.path.join(OUT, '404.html'), 'w', encoding='utf-8').write(notfound_page())
 print('wrote 404.html')
 open(os.path.join(OUT, 'sitemap.xml'), 'w', encoding='utf-8').write(

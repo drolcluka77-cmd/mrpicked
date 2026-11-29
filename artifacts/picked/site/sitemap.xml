@@ -238,4 +238,16 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://mrpicked.eu/de/datenschutz/"/>
     <xhtml:link rel="alternate" hreflang="hu" href="https://mrpicked.eu/hu/adatvedelem/"/>
   </url>
+  <url>
+    <loc>https://mrpicked.eu/ai-analysis/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mrpicked.eu/ai-analysis/"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://mrpicked.eu/sl/ai-analiza/"/>
+  </url>
+  <url>
+    <loc>https://mrpicked.eu/sl/ai-analiza/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mrpicked.eu/ai-analysis/"/>
+    <xhtml:link rel="alternate" hreflang="sl" href="https://mrpicked.eu/sl/ai-analiza/"/>
+  </url>
 </urlset>
