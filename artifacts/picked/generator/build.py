@@ -10,6 +10,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from content import GEN, IND, ROI, IND_PATH, META_MAIN, META_IND, IND_ORDER
 from privacy import PRIV, PRIV_PATH
 from quiz import QUIZ_PATH, quiz_page
+QZ_LINK = {'EN': ('New: free AI visibility analysis in 1 minute →', 'Want more detail? Answer 10 short questions and get an AI analysis plus a free 15-min strategy review →'),
+           'SL': ('Novo: brezplačna AI analiza vidnosti v 1 minuti →', 'Želite podrobneje? Odgovorite na 10 kratkih vprašanj in prejmite AI analizo ter brezplačen 15-min pregled strategije →')}
 
 CMP = {
  'EN': dict(cmpK="Compare", cmpH="Compare packages", g0="In every package", g1="Added in Recommended", g2="Added in Concierge", setupRow="One-time setup"),
@@ -358,7 +360,7 @@ def page(L, variant):
 <h1 class="h1">{words}</h1>
 <p class="hero-sub a-up" style="--d:2.05s">{e(t['sub'])}</p>
 <div class="row-wrap a-up" style="--d:2.2s"><a class="btn btn-accent" href="#check">{e(t['cta1'])}</a><a class="btn btn-ghost" href="#pricing">{e(t['cta2'])}</a></div>
-<div class="proof a-up" style="--d:2.35s"><span>{CK(ACC)}{e(t['p1'])}</span><span>{CK(ACC)}{e(t['p2'])}</span><span>{CK(ACC)}{e(t['p3'])}</span></div>
+{f'<a class="qz-link a-up" style="--d:2.28s" href="{rel(path, QUIZ_PATH[L])}">{e(QZ_LINK[L][0])}</a>\n' if L in QZ_LINK else ''}<div class="proof a-up" style="--d:2.35s"><span>{CK(ACC)}{e(t['p1'])}</span><span>{CK(ACC)}{e(t['p2'])}</span><span>{CK(ACC)}{e(t['p3'])}</span></div>
 </div>
 <div class="demo a-up" style="--d:1.85s">
 <div class="demo-top"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="demo-label">{e(t['dTitle'])}</div></div>
@@ -477,7 +479,7 @@ def page(L, variant):
 
 <section id="check" class="sec-tight">
 <div class="wrap cta rv" data-rv="check">
-<div class="stack" style="gap:14px"><h2 class="h2">{e(t['ctaH'])}</h2><p class="lead">{e(t['ctaP'])}</p></div>
+<div class="stack" style="gap:14px"><h2 class="h2">{e(t['ctaH'])}</h2><p class="lead">{e(t['ctaP'])}</p>{f'<a class="qz-link-dark" href="{rel(path, QUIZ_PATH[L])}">{e(QZ_LINK[L][1])}</a>' if L in QZ_LINK else ''}</div>
 <div>
 <form id="check-form" novalidate>
 <div class="form-msg" id="check-msg" role="status" aria-live="polite" hidden></div>
